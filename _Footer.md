@@ -5,7 +5,7 @@
 3. IOS: install the required pods by running command `npx pod-install` in the root directory
 
 ### Configure the project
-this project needs two config endpoints i.e - a)Socket Endpoint b)Stun or Turn server URL, you can find this cofig in `CallScreen.js` as variable name **STUN_SERVER** and **SOCKET_URL** 
+this project needs two config endpoints i.e - a)Socket Endpoint b)Stun or Turn server URL, you can find this config in `CallScreen.js` as variable name **STUN_SERVER** and **SOCKET_URL** 
 
 
 ### Running Project in Emulators
@@ -16,9 +16,9 @@ Android: open the android folder in Android studio -> press the play button to r
 IOS: open the ios folder in Xcode and hit the play button to run the app
 
 
-### Calling Fuctionality
-1. you have login with your unique id and give the permission to access your camera
-2. after login you can call any other by enterning his/her unique id ( id's are case sensitive )
+### Calling Functionality
+1. you have to login with your unique id and give permission to access your camera
+2. after login you can call any other by entering his/her unique id (ids are case sensitive )
 
 
 
