@@ -1,7 +1,7 @@
 ## How to run:
 
 1. clone the repository
-2. install the npm packages - npm install 
+2. install the npm packages - `npm install `
 3. IOS: install the required pods by running command `npx pod-install` in the root directory
 
 ### Configure the project
